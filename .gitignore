@@ -28,3 +28,6 @@ maps/*.yaml
 # OS
 .DS_Store
 Thumbs.db
+
+# Local editor history
+.history/
